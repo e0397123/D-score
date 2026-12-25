@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "D-score"
+abstract: "Code for D-score, a reference-free framework for holistic automatic evaluation of open-domain dialogue."
+version: 1.0.0
+authors:
+  - family-names: "Zhang"
+    given-names: "Chen"
+    orcid: "https://orcid.org/0000-0002-2406-8734"
+  - family-names: "Lee"
+    given-names: "Grandee"
+    orcid: "https://orcid.org/0000-0001-9603-5141"
+  - family-names: "D'Haro"
+    given-names: "Luis Fernando"
+    orcid: "https://orcid.org/0000-0002-3411-7384"
+  - family-names: "Li"
+    given-names: "Haizhou"
+    orcid: "https://orcid.org/0000-0001-9158-9401"
+license: Apache-2.0
+repository-code: "https://github.com/e0397123/D-score"
+preferred-citation:
+  type: article
+  title: "D-Score: Holistic Dialogue Evaluation Without Reference"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Chen"
+      orcid: "https://orcid.org/0000-0002-2406-8734"
+    - family-names: "Lee"
+      given-names: "Grandee"
+      orcid: "https://orcid.org/0000-0001-9603-5141"
+    - family-names: "D'Haro"
+      given-names: "Luis Fernando"
+      orcid: "https://orcid.org/0000-0002-3411-7384"
+    - family-names: "Li"
+      given-names: "Haizhou"
+      orcid: "https://orcid.org/0000-0001-9158-9401"
+  doi: "10.1109/taslp.2021.3074012"
+  journal: "IEEE/ACM Transactions on Audio, Speech, and Language Processing"
+  volume: 29
+  start: 2502
+  end: 2516
+  year: 2021
